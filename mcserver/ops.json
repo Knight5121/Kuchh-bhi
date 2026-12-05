@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "6fb92313-db7c-3e71-b269-43e6d8bee851",
+    "name": "Knight412",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "4929f80a-e619-363d-a0a5-f3466e8d0080",
+    "name": "Knight512",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  }
+]
